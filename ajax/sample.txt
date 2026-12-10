@@ -1,0 +1,3 @@
+Welcome to NoteNest AJAX Lab.
+This text was loaded asynchronously from a separate text file using an HTTP request.
+AJAX allows a page to update content without a full page reload.

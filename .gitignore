@@ -1,0 +1,7 @@
+.env
+.env.*
+uploads/*
+!uploads/.htaccess
+!uploads/README.txt
+visitor_count.txt
+test-db.php

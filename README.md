@@ -14,9 +14,11 @@ A PHP + MySQL project for XAMPP, combining the ten BCSL504 Web Technology Lab to
 3. Open XAMPP Control Panel and start **Apache** and **MySQL**.
 4. Open `http://localhost/phpmyadmin`.
 5. Do not select your older project database (for example `online_notes_sharing` or `database`). Click the **Import** tab from the phpMyAdmin server/home page, select this project's `database.sql`, and click **Go**. The SQL creates and selects a separate database named `online_notes_db`. If you see `Table 'users' already exists`, you likely imported a different/older SQL file into an existing database; stop and use the `database.sql` included in this ZIP. Do not drop existing databases.
-6. Check `config.php`. Default XAMPP settings are host `localhost`, port `3307` (matching the phpMyAdmin server shown in your screenshot), database `online_notes_db`, user `root`, blank password. If your MySQL service uses port 3306 instead, change `DB_PORT` in `config.php` to `3306`. If your MySQL root account has a password, update `DB_PASS`.
+6. Configure the database with environment variables `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` and `DB_PASS`. Defaults are `localhost`, `3307`, `online_notes_db`, `root` and a blank password. Set these variables in the environment used to start Apache if your MySQL settings differ.
 7. Ensure the `uploads` folder is writable by Apache/PHP.
 8. Open `http://localhost/online-notes-sharing-system/`.
+
+The optional AI features require a `GEMINI_API_KEY` environment variable. Without it, AI responses are unavailable. Never commit API keys, passwords, or uploaded user files.
 
 ## First use
 1. Register a student account.
